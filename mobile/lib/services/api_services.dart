@@ -280,6 +280,10 @@ class ApiService {
   Future<Response> updateSettings(Map<String, dynamic> change) =>
       _dio.patch("/users/me/settings", data: change);
 
+  // --- Export your data ---
+
+  Future<Response> getAccountExport() => _dio.get("/users/me/export");
+
   // --- Signed-in devices ---
 
   Future<Response> getSessions() => _dio.get("/users/me/sessions");

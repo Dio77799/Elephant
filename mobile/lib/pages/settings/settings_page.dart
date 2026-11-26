@@ -228,7 +228,7 @@ class SettingsPage extends StatelessWidget {
                 ElephantTile(
                   icon: Icons.cloud_upload_outlined,
                   title: 'Chat backup',
-                  subtitle: 'Save your chats to a file, or restore them',
+                  subtitle: 'Save your chats to a file, restore or export them',
                   onTap: () => _push(context, const BackupPage()),
                 ),
                 ElephantTile(
